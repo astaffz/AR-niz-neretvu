@@ -13,6 +13,19 @@
 /unity/[Bb]uilds/
 /unity/[Ll]ogs/
 /unity/[Uu]ser[Ss]ettings/
+# the Unity project itself lives one level down (unity/Niz Neretvu AR/)
+/unity/*/[Ll]ibrary/
+/unity/*/[Tt]emp/
+/unity/*/[Oo]bj/
+/unity/*/[Bb]uild/
+/unity/*/[Bb]uilds/
+/unity/*/[Ll]ogs/
+/unity/*/[Uu]ser[Ss]ettings/
+/unity/*/[Mm]emoryCaptures/
+/unity/*/[Rr]ecordings/
+# Unity Version Control (Plastic SCM) workspace files
+.plastic/
+/unity/*/ignore.conf
 *.log
 
 
