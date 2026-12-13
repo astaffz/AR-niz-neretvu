@@ -1,0 +1,99 @@
+
+newmtl BaseMaterial0
+Kd  1 0.886 0.357
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+
+
+newmtl BaseMaterial1
+Kd  0.302 0.233 0.173
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+
+
+newmtl BaseMaterial2
+Kd  0.1896104 0.1896104 0.1896104
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+
+
+newmtl BaseMaterial3
+Kd  0.5387013 0.3587663 0.1923164
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+
+
+newmtl BaseMaterial4
+Kd  0.4654144 0.7196445 0.8711688
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+
+
+newmtl BaseMaterial5
+Kd  0.09907747 0.153198 0.1854545
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+
+
+newmtl BaseMaterial6
+Kd  0.1308507 0.1498369 0.1698701
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+
+
+newmtl BaseMaterial7
+Kd  0.09907747 0.1411071 0.1854545
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+
+
+newmtl BaseMaterial8
+Kd  0.2228863 0.2552267 0.2893506
+Ks  0 0 0
+Ka  0 0 0
+d  1.0
+Ns  0
+illum 2
+
+
+

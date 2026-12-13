@@ -3,7 +3,17 @@ guid: e5888e1a2c832e2499cb9df55f03fd18
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: t_pruga
+    second: {fileID: 2800000, guid: 02f602ce571d91141927e2aaa3dce889, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: t_reljef_neretva_sat
+    second: {fileID: 2800000, guid: 21c1868ed38cfec4590bf0ac5cb7aa27, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0

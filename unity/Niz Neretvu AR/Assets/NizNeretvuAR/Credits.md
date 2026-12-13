@@ -1,0 +1,20 @@
+# Credits / Zasluge
+
+Text for the app's credits screen. Each third-party model folder has a README.md with the details and changes.
+
+## 3D models
+
+- "Old Bridge Mostar" 3D model by FUNES.WORLD (https://funes.world/entities/old-bridge-mostar), licensed under CC BY-NC 4.0. Modified.
+- "Old Fisherman" (https://skfb.ly/opGBH) by Bente Schoone is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). Modified.
+- "Raft by Henri" (https://skfb.ly/FTur) by Gravity Sketch is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). Modified.
+- "Rock Face 01" by Poly Haven (https://polyhaven.com/a/rock_face_01), CC0.
+
+## Map data (reljef)
+
+- Sentinel-2 cloudless – https://s2maps.eu by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2020), CC BY-NC-SA 4.0.
+- Elevation: Terrain Tiles on AWS (Mapzen), based on SRTM.
+- Rivers and railway: © OpenStreetMap contributors (ODbL).
+
+## Own work
+
+- Herzegovinian bellflower (zvončić), relief model and the ŽFBiH Talgo train: made by the author of the project.

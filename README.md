@@ -18,15 +18,18 @@ Isti model ukomponovan u fotografiju stijene (Compositor, Alpha Over):
 ```
 blender/
   Export/        gotovi izvozi: Model/ (.blend + .fbx), Teksture/, Renderi/
-  assets/        radni .blend fajlovi (zvončić, scena s mahovinom, krečnjak, reljef)
-  textures/      izvorne teksture koje koriste radni .blend fajlovi
+  assets/        radni .blend fajlovi (zvončić, reljef, očišćeni modeli trećih strana sm_*)
+  textures/      teksture koje koriste radni .blend fajlovi
+  thirdparty/    originalni preuzeti modeli, nepromijenjeni, s README licencom
   references/    referentne fotografije
 unity/
   Niz Neretvu AR/   Unity 6 projekat (URP)
     Assets/NizNeretvuAR/
-      Art/Zvoncic, Art/Reljef, Art/Props
-      Scenes/NizNeretvu.unity
-      ThirdParty/   modeli trećih strana s licencama
+      AR/              referentna slika + biblioteka
+      Art/             Reljef, Zvoncic, Stijena, Props/POI_*, Props/EDUTAINMENT_*
+      Media/           Video, Images, Audio (sadržaj POI-ja)
+      Prefabs/, Scenes/, Scripts/, UI/
+      Credits.md       sve zasluge za modele i podatke
 ```
 
 ## Izvori podataka za reljef
