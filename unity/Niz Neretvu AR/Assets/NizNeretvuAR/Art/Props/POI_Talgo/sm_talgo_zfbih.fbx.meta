@@ -3,7 +3,12 @@ guid: 934f3c0cfaa769146b71b09771ae0fea
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: m_talgo_zfbih
+    second: {fileID: 2100000, guid: 77aae68f839148238f32bc88c92ebb26, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
