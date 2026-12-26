@@ -10,6 +10,15 @@ public class TalgoOnTrack : MonoBehaviour
     [SerializeField] private float seconds = 106f;   // time for the whole railway
     [SerializeField] private float pause = 4f;       // empty track before the next run
 
+    [Header("Station stop")]
+    [SerializeField] private POIFocus focus;         // Mapa
+    [SerializeField] private Transform view;         // POIView_Talgo
+    [SerializeField] private Transform front;        // Talgo_Front, turns with the locomotive
+    [SerializeField] private AudioSource chug;       // Talgo_Light
+    [SerializeField] private AudioSource whistle;    // Talgo_Whistle
+    [SerializeField] private AudioSource steam;      // Talgo_Steam
+    [SerializeField] private float brakeSeconds = 2f;
+
 
     private static readonly float3[] points =
     {
@@ -43,11 +52,18 @@ public class TalgoOnTrack : MonoBehaviour
     private float[] behind, half;
     private float length, trainLength, travelled;
 
+    private bool stopped;
+    private float throttle = 1f;
+    private float ease = 1f;
+    private float chugVolume;
+    private float locoHalf;
+
     private void Start()
     {
         track = GetComponent<SplineContainer>();
         track.Spline = new Spline(points, TangentMode.AutoSmooth);
         length = track.CalculateLength();
+        if (chug != null) chugVolume = chug.volume;
 
         MeshFilter[] meshes = train.GetComponentsInChildren<MeshFilter>();
         parts = new Transform[meshes.Length];
@@ -67,13 +83,15 @@ public class TalgoOnTrack : MonoBehaviour
             behind[i] = (front - parts[i].localPosition.x) * scale;
             half[i] = meshes[i].sharedMesh.bounds.extents.x * scale;
             trainLength = Mathf.Max(trainLength, behind[i]);
+            if (behind[i] == 0f) locoHalf = half[i];
         }
     }
 
     private void Update()
     {
         float speed = length / seconds;
-        travelled = Mathf.Repeat(travelled + speed * Time.deltaTime, length + trainLength + speed * pause);
+        UpdateStop();
+        travelled = Mathf.Repeat(travelled + speed * ease * Time.deltaTime, length + trainLength + speed * pause);
         Vector3 up = transform.up;
 
         for (int i = 0; i < parts.Length; i++)
@@ -92,9 +110,50 @@ public class TalgoOnTrack : MonoBehaviour
 
         if (lightHolder != null)
         {
-            float centre = travelled - trainLength / 2f;
-            lightHolder.position = PointAt(centre);
-            lightHolder.gameObject.SetActive(centre > 0f && centre < length);
+            lightHolder.position = PointAt(travelled);
+            lightHolder.gameObject.SetActive(travelled > 0f && travelled < length);
+        }
+
+        if (front != null)
+        {
+            // where the locomotive would stand if it braked right now
+            float roll = speed * brakeSeconds * (Mathf.Pow(throttle, 3f) - Mathf.Pow(throttle, 4f) / 2f);
+            float stop = Mathf.Clamp(travelled + roll, locoHalf, length - locoHalf);
+            Vector3 nose = PointAt(stop + locoHalf);
+            Vector3 tail = PointAt(stop - locoHalf);
+
+            front.position = (nose + tail) / 2f;
+            front.rotation = Quaternion.LookRotation(nose - tail, up);
+        }
+    }
+
+    private void UpdateStop()
+    {
+        bool shouldStop = focus != null && view != null && focus.CurrentView == view;
+
+        if (shouldStop != stopped)
+        {
+            stopped = shouldStop;
+
+            if (stopped)
+            {
+                if (whistle != null) whistle.Stop();
+                if (steam != null) steam.Play();        // arriving
+            }
+            else
+            {
+                if (steam != null) steam.Stop();
+                if (whistle != null) whistle.Play();    // leaving
+            }
+        }
+
+        throttle = Mathf.MoveTowards(throttle, stopped ? 0f : 1f, Time.deltaTime / brakeSeconds);
+        ease = Mathf.SmoothStep(0f, 1f, throttle);
+
+        if (chug != null)
+        {
+            chug.volume = chugVolume * ease;
+            chug.pitch = Mathf.Lerp(0.6f, 1f, ease);
         }
     }
 
