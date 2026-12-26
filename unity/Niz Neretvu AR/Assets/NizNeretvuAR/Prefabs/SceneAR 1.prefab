@@ -9,6 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1725629424618267084}
+  - component: {fileID: 498206174467080108}
+  - component: {fileID: 6264872299976322749}
   m_Layer: 0
   m_Name: POI_StariMost
   m_TagString: Untagged
@@ -31,8 +33,90 @@ Transform:
   m_Children:
   - {fileID: 4321137306372108731}
   - {fileID: 721336724785553400}
+  - {fileID: 7321886561371063528}
   m_Father: {fileID: 8928800277652757773}
   m_LocalEulerAnglesHint: {x: 0, y: -18.5, z: 0}
+--- !u!65 &498206174467080108
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 81031553901421518}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.13, y: 0.05, z: 0.07}
+  m_Center: {x: 0, y: 0.017, z: -0.003}
+--- !u!114 &6264872299976322749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 81031553901421518}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventTrigger
+  m_Delegates:
+  - eventID: 4
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5566885234752187702}
+          m_TargetAssemblyTypeName: POIFocus, Assembly-CSharp
+          m_MethodName: Focus
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 7321886561371063528}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Transform, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 1
+--- !u!1 &128758264611812196
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9089171486408676117}
+  m_Layer: 0
+  m_Name: POIView_Ribar
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9089171486408676117
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128758264611812196}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.060934633, y: -0.85957026, z: 0.1055419, w: 0.49627304}
+  m_LocalPosition: {x: 0.06, y: 0.072, z: 0.051}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3373937815358325655}
+  m_LocalEulerAnglesHint: {x: 14, y: -120, z: 0}
 --- !u!1 &188634507467510146
 GameObject:
   m_ObjectHideFlags: 0
@@ -68,6 +152,7 @@ Transform:
   - {fileID: 6009927048797711343}
   - {fileID: 4757349835096961656}
   - {fileID: 675543165212355623}
+  - {fileID: 1827555208917447702}
   m_Father: {fileID: 5820326184588558963}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &302983305397550876
@@ -476,6 +561,37 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TalgoWhistleDebounce
   tootSeconds: 14.3
+--- !u!1 &1800599173234034884
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7321886561371063528}
+  m_Layer: 0
+  m_Name: POIView_StariMost
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7321886561371063528
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800599173234034884}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.1386435, y: -0.08630759, z: 0.01212974, w: 0.9864998}
+  m_LocalPosition: {x: -0.034, y: 0.054, z: -0.116}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725629424618267084}
+  m_LocalEulerAnglesHint: {x: 16, y: -10, z: 0}
 --- !u!1 &2014156622076304428
 GameObject:
   m_ObjectHideFlags: 0
@@ -1061,8 +1177,8 @@ Transform:
   m_GameObject: {fileID: 3022136087139644003}
   serializedVersion: 2
   m_LocalRotation: {x: -0.1482819, y: -0.6913845, z: -0.1482819, w: 0.6913845}
-  m_LocalPosition: {x: 0.03389371, y: 0.0083180405, z: 0.15260106}
-  m_LocalScale: {x: 0.38844663, y: 0.38844663, z: 0.38844663}
+  m_LocalPosition: {x: 0.033893723, y: 0.0083180405, z: 0.15260114}
+  m_LocalScale: {x: 0.3884467, y: 0.3884467, z: 0.3884467}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3665578429843955074}
@@ -1131,8 +1247,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 3373937815358325655}
   - {fileID: 5820326184588558963}
+  - {fileID: 3373937815358325655}
   - {fileID: 2245305946443986773}
   - {fileID: 1725629424618267084}
   - {fileID: 2458073888794909603}
@@ -1646,6 +1762,37 @@ MonoBehaviour:
   lowPulse: 0
   highPulse: 4
   seconds: 3
+--- !u!1 &6818815265737421327
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1827555208917447702}
+  m_Layer: 0
+  m_Name: POIView_Zvoncici
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1827555208917447702
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6818815265737421327}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.9935719, z: -0.11320323, w: 0}
+  m_LocalPosition: {x: 0.055, y: 0.228, z: 0.255}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3665578429843955074}
+  m_LocalEulerAnglesHint: {x: 13, y: 180, z: 0}
 --- !u!1 &7132415399326403791
 GameObject:
   m_ObjectHideFlags: 0
@@ -1655,6 +1802,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3373937815358325655}
+  - component: {fileID: 7488616185813930693}
+  - component: {fileID: 746232023858742166}
   m_Layer: 0
   m_Name: EDUTAINMENT_Ribar
   m_TagString: Untagged
@@ -1677,8 +1826,59 @@ Transform:
   m_Children:
   - {fileID: 4808171078674480324}
   - {fileID: 5378407407752094613}
+  - {fileID: 9089171486408676117}
   m_Father: {fileID: 8928800277652757773}
   m_LocalEulerAnglesHint: {x: 0, y: -1, z: 0}
+--- !u!65 &7488616185813930693
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7132415399326403791}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.026, y: 0.042, z: 0.042}
+  m_Center: {x: 0.004, y: 0.045, z: -0.029}
+--- !u!114 &746232023858742166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7132415399326403791}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventTrigger
+  m_Delegates:
+  - eventID: 4
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5566885234752187702}
+          m_TargetAssemblyTypeName: POIFocus, Assembly-CSharp
+          m_MethodName: Focus
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 9089171486408676117}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Transform, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 1
 --- !u!1 &8648862035887000210
 GameObject:
   m_ObjectHideFlags: 0
@@ -3434,13 +3634,75 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 967d91e04985b584fa456ce9bc5092d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6041413743798195913}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 967d91e04985b584fa456ce9bc5092d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2682294957700789296}
   m_SourcePrefab: {fileID: 100100000, guid: 967d91e04985b584fa456ce9bc5092d6, type: 3}
 --- !u!4 &7329768493389973990 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 967d91e04985b584fa456ce9bc5092d6, type: 3}
   m_PrefabInstance: {fileID: 7075762912876391949}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7994805441096602460 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 967d91e04985b584fa456ce9bc5092d6, type: 3}
+  m_PrefabInstance: {fileID: 7075762912876391949}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6041413743798195913
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7994805441096602460}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3870872619445644196, guid: 967d91e04985b584fa456ce9bc5092d6, type: 3}
+--- !u!114 &2682294957700789296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7994805441096602460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventTrigger
+  m_Delegates:
+  - eventID: 4
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5566885234752187702}
+          m_TargetAssemblyTypeName: POIFocus, Assembly-CSharp
+          m_MethodName: Focus
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 1827555208917447702}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Transform, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 1
 --- !u!1001 &7166491229132302178
 PrefabInstance:
   m_ObjectHideFlags: 0
