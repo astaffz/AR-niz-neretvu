@@ -14,6 +14,7 @@ Text for the app's credits screen. Each third-party model folder has a README.md
 - "train whistle toy with contact mic.wav" (https://freesound.org/s/98853/) by the_toilet_guy is licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: raised pitch, changed speed, trimmed, silence added.
 - "Steam engine" (https://freesound.org/s/558259/) by SamsterBirdies, CC0.
 - "Steam Release - Sound Effect" (https://www.youtube.com/watch?v=VKJD_IWYLig) by Free Sounds Collection. Modified: trimmed.
+- "Xylophone C" (https://freesound.org/s/232002/) by DANMITCH3LL is licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: trimmed, converted to mono, pitch changed.
 
 ## Map data (reljef)
 

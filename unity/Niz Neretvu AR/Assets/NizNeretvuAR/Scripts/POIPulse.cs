@@ -9,6 +9,8 @@ public class POIPulse : MonoBehaviour
 
     Light spotlightObject;
     float normalIntensity;
+    float normalRange;
+    float normalScale;
     bool pressed;
 
     string Key => "POI_" + poiID + "_pressed";
@@ -18,17 +20,23 @@ public class POIPulse : MonoBehaviour
         spotlightObject = GetComponent<Light>();
         normalIntensity = spotlightObject.intensity;
         pressed = PlayerPrefs.GetInt(Key, 0) == 1; // PlayerPrefs ne spašava boolove iz nekog razloga.
+        normalRange = spotlightObject.range;
+        normalScale = transform.lossyScale.x;   
     }
 
     void Update()
     {
-        if (pressed) return;
+        float pulse = 1f;
+        if (!pressed)
+        {
+            float periodicPulse = Mathf.Sin(Time.time * 2f * Mathf.PI / seconds);
+            float t = (periodicPulse + 1f) / 2f;
+            pulse = Mathf.Lerp(lowPulse, highPulse, t);
+        }
 
-        float periodicPulse = Mathf.Sin(Time.time * 2f * Mathf.PI / seconds);
-        float t = (periodicPulse + 1f) / 2f; // Normalizacija sinusa sa [-1,1] na [0,1] zbog linearne interpolacije.
-        spotlightObject.intensity = normalIntensity * Mathf.Lerp(lowPulse, highPulse, t); // intepoliraj na [lowPulse, highPulse]
-
-        
+        float zoom = transform.lossyScale.x / normalScale;
+        spotlightObject.range = normalRange * zoom;
+        spotlightObject.intensity = normalIntensity * pulse * zoom * zoom;
     }
 
     [ContextMenu("Press POI")]
