@@ -15,6 +15,9 @@ Text for the app's credits screen. Each third-party model folder has a README.md
 - "Steam engine" (https://freesound.org/s/558259/) by SamsterBirdies, CC0.
 - "Steam Release - Sound Effect" (https://www.youtube.com/watch?v=VKJD_IWYLig) by Free Sounds Collection. Modified: trimmed.
 - "Xylophone C" (https://freesound.org/s/232002/) by DANMITCH3LL is licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: trimmed, converted to mono, pitch changed.
+- "River Amer NL May 1140AM DeNoise 210528_0288.wav" (https://freesound.org/s/624589/) by klankbeeld (https://freesound.org/people/klankbeeld/) is licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: mixed with the next sound, trimmed, made louder, looped.
+- "Relaxing, Mountains, Rivers, Streams, Running Water" (https://freesound.org/s/469009/) by INNORECORDS, CC0.
+- "WINDDsgn_Mountain Wind With Gusts And Drafts.Artificial 1_EM" (https://freesound.org/s/760726/) by newlocknew is licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: trimmed, looped.
 
 ## Map data (reljef)
 
