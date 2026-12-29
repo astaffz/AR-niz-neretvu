@@ -147,6 +147,8 @@ MonoBehaviour:
   picture: {fileID: 0}
   sounds: []
   video: {fileID: 0}
+  showSeasons: 0
+  song: {fileID: 0}
   scrollWidth: 668
   scrollHeight: 904
 --- !u!1 &188634507467510146
@@ -338,6 +340,8 @@ MonoBehaviour:
   picture: {fileID: 21300000, guid: 6a94f09dddfb495488064041f1429630, type: 3}
   sounds: []
   video: {fileID: 0}
+  showSeasons: 0
+  song: {fileID: 0}
   scrollWidth: 924
   scrollHeight: 904
 --- !u!1 &1320368681075071193
@@ -731,6 +735,8 @@ MonoBehaviour:
   picture: {fileID: 0}
   sounds: []
   video: {fileID: 32900000, guid: b85255b2f9bb41888abf41d6f4a32b26, type: 3}
+  showSeasons: 0
+  song: {fileID: 0}
   scrollWidth: 924
   scrollHeight: 904
 --- !u!1 &2014156622076304428
@@ -2083,6 +2089,24 @@ MonoBehaviour:
   lowPulse: 0
   highPulse: 4
   seconds: 3
+--- !u!114 &3840247959887165339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6818815265737421327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c50c11c057594f048306fe904e0ddf48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BellflowerSong
+  flowers:
+  - {fileID: 5567708483374155261}
+  - {fileID: 1180108170685895361}
+  - {fileID: 3123200432597752655}
+  - {fileID: 1553224129246926656}
+  - {fileID: 6383407569961523480}
 --- !u!1 &6818815265737421327
 GameObject:
   m_ObjectHideFlags: 0
@@ -2093,6 +2117,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1827555208917447702}
   - component: {fileID: 2094117890894573342}
+  - component: {fileID: 3840247959887165339}
   m_Layer: 0
   m_Name: POIView_Zvoncici
   m_TagString: Untagged
@@ -2128,10 +2153,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIInfo
   title: "Hercegova\u010Dki zvon\u010Di\u0107"
-  text: Raste u pukotinama stijena i cvjeta od juna do augusta. Prvi ga je sakupio Arpad von Degen 20. jula 1886. na Prenju.
+  text: "<i>Campanula hercegovina</i>\nEndem Dinarida koji raste u pukotinama kre\u010Dnja\u010Dkih stijena. Cvjeta od juna do augusta svijetloplavim zvonastim cvjetovima s pet re\u017Enjeva. Otkriven je 20. jula 1886. na Tisovici na Prenju."
   picture: {fileID: 0}
   sounds: []
   video: {fileID: 0}
+  showSeasons: 1
+  song: {fileID: 3840247959887165339}
   scrollWidth: 668
   scrollHeight: 904
 --- !u!1 &7132415399326403791
@@ -2562,6 +2589,8 @@ MonoBehaviour:
   - {fileID: 1623394901833315465}
   - {fileID: 6231613581927299217}
   video: {fileID: 0}
+  showSeasons: 0
+  song: {fileID: 0}
   scrollWidth: 668
   scrollHeight: 844
 --- !u!1 &8937088266797728741
@@ -2865,6 +2894,7 @@ MonoBehaviour:
   semitones: 7
   focus: {fileID: 5566885234752187702}
   POIView: {fileID: 1827555208917447702}
+  pulse: {fileID: 1078065473188399411}
   angle: 20
   time: 0.7
 --- !u!4 &675543165212355623 stripped
@@ -3117,6 +3147,7 @@ MonoBehaviour:
   semitones: 0
   focus: {fileID: 5566885234752187702}
   POIView: {fileID: 1827555208917447702}
+  pulse: {fileID: 1078065473188399411}
   angle: 20
   time: 0.7
 --- !u!4 &602051642752977918 stripped
@@ -4128,6 +4159,7 @@ MonoBehaviour:
   semitones: 5
   focus: {fileID: 5566885234752187702}
   POIView: {fileID: 1827555208917447702}
+  pulse: {fileID: 1078065473188399411}
   angle: 20
   time: 0.7
 --- !u!1001 &5633975688930957322
@@ -4445,6 +4477,7 @@ MonoBehaviour:
   semitones: 4
   focus: {fileID: 5566885234752187702}
   POIView: {fileID: 1827555208917447702}
+  pulse: {fileID: 1078065473188399411}
   angle: 20
   time: 0.7
 --- !u!1001 &6358545100889098285
@@ -5154,6 +5187,7 @@ MonoBehaviour:
   semitones: 2
   focus: {fileID: 5566885234752187702}
   POIView: {fileID: 1827555208917447702}
+  pulse: {fileID: 1078065473188399411}
   angle: 20
   time: 0.7
 --- !u!1001 &7263094935072196916
@@ -5406,5 +5440,6 @@ MonoBehaviour:
   semitones: 4
   focus: {fileID: 5566885234752187702}
   POIView: {fileID: 1827555208917447702}
+  pulse: {fileID: 1078065473188399411}
   angle: 20
   time: 0.7
