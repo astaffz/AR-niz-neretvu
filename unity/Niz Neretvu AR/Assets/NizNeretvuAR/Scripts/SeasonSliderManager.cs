@@ -10,7 +10,7 @@ public class SeasonSliderManager : MonoBehaviour
     [SerializeField] private TMP_FontAsset regularFont;
     [SerializeField] private TMP_FontAsset selectedFont;
 
-    public static int CurrentSeason { get; private set; }
+    public static int CurrentSeason { get; private set; } = 2;
     public static event Action<int> SeasonChanged;
 
     private Slider slider;
@@ -30,6 +30,7 @@ public class SeasonSliderManager : MonoBehaviour
     }
     private void OnEnable()
     {
+        slider.SetValueWithoutNotify(CurrentSeason);
         slider.onValueChanged.AddListener(SelectSeason);
         SelectSeason(slider.value);
     }

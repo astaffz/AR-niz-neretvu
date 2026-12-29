@@ -12,6 +12,7 @@ public class BellflowerNote : MonoBehaviour, IPointerClickHandler
     [SerializeField] private float semitones;
     [SerializeField] private POIFocus focus;
     [SerializeField] private Transform POIView;
+    [SerializeField] private POIPulse pulse;
 
     [Header("Swinging Animation")]
     [SerializeField] private float angle = 20f;
@@ -52,7 +53,10 @@ public class BellflowerNote : MonoBehaviour, IPointerClickHandler
         if (focus.CurrentView == POIView)
             Play();
         else
+        {
             focus.Focus(POIView);
+            pulse.MarkPressed();
+        }
     }
 
 }

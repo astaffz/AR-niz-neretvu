@@ -15,6 +15,8 @@ public class POIHudManager : MonoBehaviour
     [SerializeField] private Image picture;
     [SerializeField] private POISound sound;
     [SerializeField] private POIVideo video;
+    [SerializeField] private GameObject seasonSlider;
+    [SerializeField] private POISong song;
 
     private POIFocus focus;
     private CanvasGroup canvasGroup;
@@ -71,6 +73,8 @@ public class POIHudManager : MonoBehaviour
         video.Use(info.video);
         scroll.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, info.scrollWidth);
         scroll.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, info.scrollHeight);
+        seasonSlider.SetActive(info.showSeasons);
+        song.Use(info.song);
     }
 
     public void Back()

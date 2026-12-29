@@ -8,6 +8,8 @@ public class POIInfo : MonoBehaviour
     public Sprite picture;
     public AudioSource[] sounds;
     public VideoClip video;
+    public bool showSeasons;
+    public BellflowerSong song;
     public float scrollWidth = 668f;
     public float scrollHeight = 904f;
 }
