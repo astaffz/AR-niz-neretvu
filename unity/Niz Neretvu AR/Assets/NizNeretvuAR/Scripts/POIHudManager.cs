@@ -1,0 +1,75 @@
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class POIHudManager : MonoBehaviour
+{
+    [SerializeField] private SceneManager screens;
+    [SerializeField] private GameObject mainHUD;
+    [SerializeField] private GameObject poiHUD;
+
+    [Header("Scroll")]
+    [SerializeField] private RectTransform scroll;
+    [SerializeField] private TMP_Text title;
+    [SerializeField] private TMP_Text description;
+    [SerializeField] private Image picture;
+
+    private POIFocus focus;
+    private CanvasGroup canvasGroup;
+
+    private void Awake()
+    {
+        if (!TryGetComponent(out canvasGroup))
+            canvasGroup = gameObject.AddComponent<CanvasGroup>();
+    }
+
+    private void OnEnable()
+    {
+        POIFocus.FocusChanged += LockScreens;
+        POIFocus.MoveFinished += ShowPOI;
+    }
+
+    private void OnDisable()
+    {
+        POIFocus.FocusChanged -= LockScreens;
+        POIFocus.MoveFinished -= ShowPOI;
+    }
+
+    private void LockScreens(POIFocus changedFocus)
+    {
+        canvasGroup.interactable = false;
+    }
+
+    private void ShowPOI(POIFocus changedFocus)
+    {
+        canvasGroup.interactable = true;
+        focus = changedFocus;
+        Transform view = focus.CurrentView;
+        POIInfo info = view != null ? view.GetComponent<POIInfo>() : null;
+
+        if (info == null)
+        {
+            screens.Show(mainHUD);
+            return;
+        }
+
+        Fill(info);
+        screens.Show(poiHUD);
+    }
+
+    private void Fill(POIInfo info)
+    {
+        title.text = info.title;
+        description.text = info.text;
+
+        picture.sprite = info.picture;
+        picture.gameObject.SetActive(info.picture != null);
+
+        scroll.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, info.scrollWidth);
+    }
+
+    public void Back()
+    {
+        focus.Back();
+    }
+}

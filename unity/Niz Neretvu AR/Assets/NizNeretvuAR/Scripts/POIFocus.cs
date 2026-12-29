@@ -1,9 +1,14 @@
+using System;
 using UnityEngine;
 
 public class POIFocus : MonoBehaviour
 {
-    [SerializeField] private float transitionLength = 1.2f;
+    [SerializeField] private float transitionLength = 0.6f;
     [SerializeField] private float zoomLevel = 2f;
+
+    public Transform CurrentView => currentView;
+    public static event Action<POIFocus> FocusChanged;
+    public static event Action<POIFocus> MoveFinished;
 
     private Vector3 homePosition, homeScale;
     private Quaternion homeRotation;
@@ -21,7 +26,7 @@ public class POIFocus : MonoBehaviour
     private Transform currentView;
     private float transitionProgress;
 
-    public Transform CurrentView => currentView;
+    
 
     private void Awake()
     {
@@ -36,10 +41,7 @@ public class POIFocus : MonoBehaviour
     public void Focus(Transform view)
     {
         if (currentView == view)
-        {
-            Back(); // TODO: Prebaciti logiku na UI dugme
             return;
-        }
         Vector3 viewPosition = transform.InverseTransformPoint(view.position);
         Quaternion viewRotation = Quaternion.Inverse(transform.rotation) * view.rotation;
 
@@ -49,11 +51,13 @@ public class POIFocus : MonoBehaviour
 
         currentView = view;
         BeginMove();
+        FocusChanged?.Invoke(this);
     }
     public void Back()
     {
         currentView = null;
         BeginMove();
+        FocusChanged?.Invoke(this);
     }
 
     private void BeginMove()
@@ -66,6 +70,7 @@ public class POIFocus : MonoBehaviour
 
     private void LateUpdate()
     {
+        bool wasMoving = transitionProgress < 1f;
         transitionProgress = Mathf.MoveTowards(transitionProgress, 1f, Time.deltaTime / transitionLength);
         float t = Mathf.SmoothStep(0f, 1f, transitionProgress);
 
@@ -82,5 +87,8 @@ public class POIFocus : MonoBehaviour
         transform.position = Vector3.Lerp(transitionStartPosition, goalPosition, t);
         transform.rotation = Quaternion.Slerp(transitionStartRotation, goalRotation, t);
         transform.localScale = Vector3.Lerp(transitionStartScale, goalScale, t);
+
+        if (wasMoving && transitionProgress >= 1f)
+            MoveFinished?.Invoke(this);
     }
 }

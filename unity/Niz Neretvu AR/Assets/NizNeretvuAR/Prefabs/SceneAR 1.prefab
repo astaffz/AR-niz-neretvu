@@ -107,6 +107,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9089171486408676117}
+  - component: {fileID: 5042399900788574627}
   m_Layer: 0
   m_Name: POIView_Ribar
   m_TagString: Untagged
@@ -129,6 +130,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3373937815358325655}
   m_LocalEulerAnglesHint: {x: 14, y: -120, z: 0}
+--- !u!114 &5042399900788574627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128758264611812196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f11616674fbc30448b5d8b1b9df18b77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::POIInfo
+  title: Mehkousna pastrmka
+  text: "Pomozi ribaru Dervi da upeca mehkousnu pastrmku. Ka\u017Ee da imaju mala i mehka usta."
+  picture: {fileID: 0}
+  scrollWidth: 668
 --- !u!1 &188634507467510146
 GameObject:
   m_ObjectHideFlags: 0
@@ -278,6 +295,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6391286583885154488}
+  - component: {fileID: 6702741290808965441}
   m_Layer: 0
   m_Name: POIVIew_Talgo
   m_TagString: Untagged
@@ -300,6 +318,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6364440730015697804}
   m_LocalEulerAnglesHint: {x: 23, y: 150, z: 0}
+--- !u!114 &6702741290808965441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977194629645045930}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f11616674fbc30448b5d8b1b9df18b77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::POIInfo
+  title: "Voz Sarajevo - \u010Capljina"
+  text: .
+  picture: {fileID: 0}
+  scrollWidth: 814
 --- !u!1 &1320368681075071193
 GameObject:
   m_ObjectHideFlags: 0
@@ -651,6 +685,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7321886561371063528}
+  - component: {fileID: 1617474996502058623}
   m_Layer: 0
   m_Name: POIView_StariMost
   m_TagString: Untagged
@@ -673,6 +708,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1725629424618267084}
   m_LocalEulerAnglesHint: {x: 18, y: -174, z: 0}
+--- !u!114 &1617474996502058623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800599173234034884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f11616674fbc30448b5d8b1b9df18b77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::POIInfo
+  title: Stari most
+  text: 
+  picture: {fileID: 0}
+  scrollWidth: 924
 --- !u!1 &2014156622076304428
 GameObject:
   m_ObjectHideFlags: 0
@@ -1364,7 +1415,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 470a018e8379c054d8c0178685966b48, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIFocus
-  transitionLength: 1.2
+  transitionLength: 0.6
   zoomLevel: 2
 --- !u!114 &2722900717379299510
 MonoBehaviour:
@@ -1658,7 +1709,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AmbienceSoundManager
   focusManager: {fileID: 5566885234752187702}
   viewInFocus: {fileID: 1827555208917447702}
-  loudness: 0.3
+  loudness: 0.7
   fadeSeconds: 1
 --- !u!1 &5997097429351284345
 GameObject:
@@ -2032,6 +2083,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1827555208917447702}
+  - component: {fileID: 2094117890894573342}
   m_Layer: 0
   m_Name: POIView_Zvoncici
   m_TagString: Untagged
@@ -2054,6 +2106,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3665578429843955074}
   m_LocalEulerAnglesHint: {x: 13, y: 180, z: 0}
+--- !u!114 &2094117890894573342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6818815265737421327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f11616674fbc30448b5d8b1b9df18b77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::POIInfo
+  title: "Hercegova\u010Dki zvon\u010Di\u0107"
+  text: Raste u pukotinama stijena i cvjeta od juna do augusta. Prvi ga je sakupio Arpad von Degen 20. jula 1886. na Prenju.
+  picture: {fileID: 0}
+  scrollWidth: 668
 --- !u!1 &7132415399326403791
 GameObject:
   m_ObjectHideFlags: 0
@@ -2440,6 +2508,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3803449087410949317}
+  - component: {fileID: 1397629572024109486}
   m_Layer: 0
   m_Name: POIView_Tekija
   m_TagString: Untagged
@@ -2462,6 +2531,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8281697240155145188}
   m_LocalEulerAnglesHint: {x: 12.3, y: -147.2, z: 0}
+--- !u!114 &1397629572024109486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8787789716550370214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f11616674fbc30448b5d8b1b9df18b77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::POIInfo
+  title: Tekija na Buni
+  text: 
+  picture: {fileID: 0}
+  scrollWidth: 668
 --- !u!1 &8937088266797728741
 GameObject:
   m_ObjectHideFlags: 0
