@@ -149,6 +149,7 @@ MonoBehaviour:
   video: {fileID: 0}
   showSeasons: 0
   song: {fileID: 0}
+  opensFishingGame: 1
   scrollWidth: 668
   scrollHeight: 904
 --- !u!1 &188634507467510146

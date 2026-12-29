@@ -7,6 +7,7 @@ public class POIHudManager : MonoBehaviour
     [SerializeField] private SceneManager screens;
     [SerializeField] private GameObject mainHUD;
     [SerializeField] private GameObject poiHUD;
+    [SerializeField] private GameObject fishingHUD;
 
     [Header("Scroll")]
     [SerializeField] private RectTransform scroll;
@@ -54,6 +55,12 @@ public class POIHudManager : MonoBehaviour
         if (info == null)
         {
             screens.Show(mainHUD);
+            return;
+        }
+
+        if (info.opensFishingGame)
+        {
+            screens.Show(fishingHUD);
             return;
         }
 

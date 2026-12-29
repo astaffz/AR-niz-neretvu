@@ -10,6 +10,7 @@ public class POIInfo : MonoBehaviour
     public VideoClip video;
     public bool showSeasons;
     public BellflowerSong song;
+    public bool opensFishingGame;
     public float scrollWidth = 668f;
     public float scrollHeight = 904f;
 }
