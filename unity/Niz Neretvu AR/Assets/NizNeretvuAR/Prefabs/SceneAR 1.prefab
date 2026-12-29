@@ -146,6 +146,7 @@ MonoBehaviour:
   text: "Pomozi ribaru Dervi da upeca mehkousnu pastrmku. Ka\u017Ee da imaju mala i mehka usta."
   picture: {fileID: 0}
   sounds: []
+  video: {fileID: 0}
   scrollWidth: 668
   scrollHeight: 904
 --- !u!1 &188634507467510146
@@ -336,6 +337,7 @@ MonoBehaviour:
   text: "Britanski list \u201EThe Guardian\u201C uvrstio je prugu Sarajevo\u2013Mostar me\u0111u 18 najljep\u0161ih na svijetu. Voz Talgo prolazi dvaput dnevno izme\u0111u Prenja i \u010Cabulje, gdje rastu zvon\u010Di\u0107i."
   picture: {fileID: 21300000, guid: 6a94f09dddfb495488064041f1429630, type: 3}
   sounds: []
+  video: {fileID: 0}
   scrollWidth: 924
   scrollHeight: 904
 --- !u!1 &1320368681075071193
@@ -724,10 +726,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f11616674fbc30448b5d8b1b9df18b77, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIInfo
-  title: Stari most
-  text: 
+  title: Kanjon Neretve i Stari most
+  text: "Stari most je izgradio mimar Hajrudin 1566. godine. Prema legendi, bojao se da \u0107e most pasti, pa je oti\u0161ao iz grada prije nego \u0161to se otvorio. Sa visine od 24 metra i danas se tradicionalno ska\u010De u Neretvu."
   picture: {fileID: 0}
   sounds: []
+  video: {fileID: 32900000, guid: b85255b2f9bb41888abf41d6f4a32b26, type: 3}
   scrollWidth: 924
   scrollHeight: 904
 --- !u!1 &2014156622076304428
@@ -2128,6 +2131,7 @@ MonoBehaviour:
   text: Raste u pukotinama stijena i cvjeta od juna do augusta. Prvi ga je sakupio Arpad von Degen 20. jula 1886. na Prenju.
   picture: {fileID: 0}
   sounds: []
+  video: {fileID: 0}
   scrollWidth: 668
   scrollHeight: 904
 --- !u!1 &7132415399326403791
@@ -2557,6 +2561,7 @@ MonoBehaviour:
   sounds:
   - {fileID: 1623394901833315465}
   - {fileID: 6231613581927299217}
+  video: {fileID: 0}
   scrollWidth: 668
   scrollHeight: 844
 --- !u!1 &8937088266797728741

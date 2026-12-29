@@ -14,6 +14,7 @@ public class POIHudManager : MonoBehaviour
     [SerializeField] private TMP_Text description;
     [SerializeField] private Image picture;
     [SerializeField] private POISound sound;
+    [SerializeField] private POIVideo video;
 
     private POIFocus focus;
     private CanvasGroup canvasGroup;
@@ -67,6 +68,7 @@ public class POIHudManager : MonoBehaviour
         picture.gameObject.SetActive(info.picture != null);
 
         sound.Use(info.sounds);
+        video.Use(info.video);
         scroll.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, info.scrollWidth);
         scroll.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, info.scrollHeight);
     }

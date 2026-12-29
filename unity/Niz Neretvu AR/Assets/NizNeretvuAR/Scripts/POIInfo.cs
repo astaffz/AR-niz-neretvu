@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Video;
 
 public class POIInfo : MonoBehaviour
 {
@@ -6,6 +7,7 @@ public class POIInfo : MonoBehaviour
     [TextArea(4, 12)] public string text;
     public Sprite picture;
     public AudioSource[] sounds;
+    public VideoClip video;
     public float scrollWidth = 668f;
     public float scrollHeight = 904f;
 }

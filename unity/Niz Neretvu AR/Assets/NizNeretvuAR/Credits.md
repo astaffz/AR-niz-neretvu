@@ -18,6 +18,11 @@ Text for the app's credits screen. Each third-party model folder has a README.md
 - "River Amer NL May 1140AM DeNoise 210528_0288.wav" (https://freesound.org/s/624589/) by klankbeeld (https://freesound.org/people/klankbeeld/) is licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: mixed with the next sound, trimmed, made louder, looped.
 - "Relaxing, Mountains, Rivers, Streams, Running Water" (https://freesound.org/s/469009/) by INNORECORDS, CC0.
 - "WINDDsgn_Mountain Wind With Gusts And Drafts.Artificial 1_EM" (https://freesound.org/s/760726/) by newlocknew is licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: trimmed, looped.
+- "Emina", sevdalinka, guitar instrumental. [citation needed]
+
+## Video
+
+- "Vanlife reis Balkan en Europa, Sarajevo to Mostar" (https://www.youtube.com/watch?v=VRTlhgQBZsY) by 4 MAN on the road, Creative Commons Attribution. Modified: shortened and joined with another clip.
 
 ## Map data (reljef)
 

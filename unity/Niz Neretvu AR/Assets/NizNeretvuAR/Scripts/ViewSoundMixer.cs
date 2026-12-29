@@ -25,7 +25,7 @@ public class ViewSounds : MonoBehaviour
     {
         float goal = 1f;
         if (IsOpen(dimViews)) goal = dimLevel;
-        if (IsOpen(muteViews)) goal = 0f;
+        if (IsOpen(muteViews) || POIVideo.IsPlaying) goal = 0f;
 
         level = Mathf.MoveTowards(level, goal, Time.deltaTime / fadeSeconds);
         mixer.SetFloat("MapVolume", Mathf.Log10(Mathf.Max(level, 0.0001f)) * 20f);
