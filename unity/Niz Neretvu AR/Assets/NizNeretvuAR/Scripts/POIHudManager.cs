@@ -13,6 +13,7 @@ public class POIHudManager : MonoBehaviour
     [SerializeField] private TMP_Text title;
     [SerializeField] private TMP_Text description;
     [SerializeField] private Image picture;
+    [SerializeField] private POISound sound;
 
     private POIFocus focus;
     private CanvasGroup canvasGroup;
@@ -65,7 +66,9 @@ public class POIHudManager : MonoBehaviour
         picture.sprite = info.picture;
         picture.gameObject.SetActive(info.picture != null);
 
+        sound.Use(info.sounds);
         scroll.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, info.scrollWidth);
+        scroll.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, info.scrollHeight);
     }
 
     public void Back()

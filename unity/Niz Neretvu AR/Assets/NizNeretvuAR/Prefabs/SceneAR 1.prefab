@@ -145,7 +145,9 @@ MonoBehaviour:
   title: Mehkousna pastrmka
   text: "Pomozi ribaru Dervi da upeca mehkousnu pastrmku. Ka\u017Ee da imaju mala i mehka usta."
   picture: {fileID: 0}
+  sounds: []
   scrollWidth: 668
+  scrollHeight: 904
 --- !u!1 &188634507467510146
 GameObject:
   m_ObjectHideFlags: 0
@@ -331,9 +333,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIInfo
   title: "Voz Sarajevo - \u010Capljina"
-  text: .
-  picture: {fileID: 0}
-  scrollWidth: 814
+  text: "Britanski list \u201EThe Guardian\u201C uvrstio je prugu Sarajevo\u2013Mostar me\u0111u 18 najljep\u0161ih na svijetu. Voz Talgo prolazi dvaput dnevno izme\u0111u Prenja i \u010Cabulje, gdje rastu zvon\u010Di\u0107i."
+  picture: {fileID: 21300000, guid: 6a94f09dddfb495488064041f1429630, type: 3}
+  sounds: []
+  scrollWidth: 924
+  scrollHeight: 904
 --- !u!1 &1320368681075071193
 GameObject:
   m_ObjectHideFlags: 0
@@ -723,7 +727,9 @@ MonoBehaviour:
   title: Stari most
   text: 
   picture: {fileID: 0}
+  sounds: []
   scrollWidth: 924
+  scrollHeight: 904
 --- !u!1 &2014156622076304428
 GameObject:
   m_ObjectHideFlags: 0
@@ -1415,7 +1421,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 470a018e8379c054d8c0178685966b48, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIFocus
-  transitionLength: 0.6
+  transitionLength: 1
   zoomLevel: 2
 --- !u!114 &2722900717379299510
 MonoBehaviour:
@@ -2121,7 +2127,9 @@ MonoBehaviour:
   title: "Hercegova\u010Dki zvon\u010Di\u0107"
   text: Raste u pukotinama stijena i cvjeta od juna do augusta. Prvi ga je sakupio Arpad von Degen 20. jula 1886. na Prenju.
   picture: {fileID: 0}
+  sounds: []
   scrollWidth: 668
+  scrollHeight: 904
 --- !u!1 &7132415399326403791
 GameObject:
   m_ObjectHideFlags: 0
@@ -2544,9 +2552,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIInfo
   title: Tekija na Buni
-  text: 
+  text: "Prepoznatljiva dervi\u0161ka tekija izgra\u0111ena oko 1520. godine u Blagaju. Pored Tekije, iz pe\u0107ine izvire rijeka Buna, jedno od najve\u0107ih kr\u0161kih izvori\u0161ta na svijetu. "
   picture: {fileID: 0}
+  sounds:
+  - {fileID: 1623394901833315465}
+  - {fileID: 6231613581927299217}
   scrollWidth: 668
+  scrollHeight: 844
 --- !u!1 &8937088266797728741
 GameObject:
   m_ObjectHideFlags: 0
@@ -4628,7 +4640,7 @@ AudioSource:
   m_GameObject: {fileID: 5039654106335835430}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -6514329559297376667, guid: 5dd728bfebd9e43458364db50a97436f, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 0ea41ac011df9f14e8aed7c94da8713f, type: 3}
   m_PlayOnAwake: 1
