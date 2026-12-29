@@ -1693,7 +1693,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Mehkousna pastrmka \u017eivi u Neretvi i Buni. Ranjiva je vrsta."
+  m_text: "Mehkousna pastrmka \u017Eivi u Neretvi i Buni. Ranjiva je vrsta i njih nema puno."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5ae87fe2e437e8e42a5dd97fe7782a31, type: 2}
   m_sharedMaterial: {fileID: -6975584259949068503, guid: 5ae87fe2e437e8e42a5dd97fe7782a31, type: 2}

@@ -753,14 +753,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2094117890894573342, guid: b93add1aa883ce54eae49268398e0146, type: 3}
-      propertyPath: text
-      value: "<i>Campanula hercegovina</i>\nEndem Dinarida koji raste u pukotinama kre\u010Dnja\u010Dkih stijena. Cvjeta <b>od juna do augusta</b> svijetloplavim zvonastim cvjetovima s pet re\u017Enjeva. Otkrio ga je Arpad von Degen, 20. jula 1886. na Tisovici na Prenju."
-      objectReference: {fileID: 0}
-    - target: {fileID: 6702741290808965441, guid: b93add1aa883ce54eae49268398e0146, type: 3}
-      propertyPath: text
-      value: "Britanski list <i>\"The Guardian\u201C </i> uvrstio je prugu Sarajevo\u2013Mostar <b>me\u0111u 18 najljep\u0161ih na svijetu.</b> Voz Talgo prolazi dvaput dnevno izme\u0111u Prenja i \u010Cabulje, gdje rastu zvon\u010Di\u0107i."
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

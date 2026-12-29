@@ -9,6 +9,7 @@ Text for the app's credits screen. Each third-party model folder has a README.md
 - "Raft by Henri" (https://skfb.ly/FTur) by Gravity Sketch is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). Modified.
 - "Rock Face 01" by Poly Haven (https://polyhaven.com/a/rock_face_01), CC0.
 - ŽFBiH Talgo train and Blagaj Tekija: modelled with AI (Claude, Anthropic) in Blender, under the direction of the author of the project. The Tekija's proportions follow survey drawings on Archnet (https://www.archnet.org/sites/14915).
+- Grill, ćevapi and Ford Kuga (Aidov babo): modelled with AI (Claude, Anthropic) in Blender, under the direction of the author of the project.
 
 ## Sounds
 
@@ -20,6 +21,7 @@ Text for the app's credits screen. Each third-party model folder has a README.md
 - "Relaxing, Mountains, Rivers, Streams, Running Water" (https://freesound.org/s/469009/) by INNORECORDS, CC0.
 - "WINDDsgn_Mountain Wind With Gusts And Drafts.Artificial 1_EM" (https://freesound.org/s/760726/) by newlocknew is licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Modified: trimmed, looped.
 - "Emina", sevdalinka, guitar instrumental. [citation needed]
+- Line spoken by Dragan Marinković Maca as Pipa in "Na rubu pameti", season 1, episode 9 (https://www.youtube.com/watch?v=frwiXQQ92qk), BH Content Lab. All rights belong to the authors; short excerpt used in a non-commercial student project. Modified: trimmed, converted to mono, made louder.
 
 ## Video
 
