@@ -22,6 +22,7 @@ public class BellflowerNote : MonoBehaviour, IPointerClickHandler
     private Quaternion resting;
     private float swing;
 
+    private const int Summer = 2;
 
     private void Awake()
     {
@@ -33,11 +34,13 @@ public class BellflowerNote : MonoBehaviour, IPointerClickHandler
 
     public void Play()
     {
+        if (SeasonSliderManager.CurrentSeason != Summer) return;
         noteSource.Play(); swing = 1f;
     }
 
     private void Update()
     {
+        if (noteSource.isPlaying && SeasonSliderManager.CurrentSeason != Summer) noteSource.Stop();
         bellflower.sharedMaterial = noteSource.isPlaying ? glowingMaterial : normalMaterial;
         swing = Mathf.MoveTowards(swing, 0f, Time.deltaTime / time);
         float currentAngle = Mathf.Sin((1f - swing) * 4f * Mathf.PI) * swing * angle;
