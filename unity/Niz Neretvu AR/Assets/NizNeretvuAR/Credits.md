@@ -8,6 +8,7 @@ Text for the app's credits screen. Each third-party model folder has a README.md
 - "Old Fisherman" (https://skfb.ly/opGBH) by Bente Schoone is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). Modified.
 - "Raft by Henri" (https://skfb.ly/FTur) by Gravity Sketch is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). Modified.
 - "Rock Face 01" by Poly Haven (https://polyhaven.com/a/rock_face_01), CC0.
+- ŽFBiH Talgo train and Blagaj Tekija: modelled with AI (Claude, Anthropic) in Blender, under the direction of the author of the project. The Tekija's proportions follow survey drawings on Archnet (https://www.archnet.org/sites/14915).
 
 ## Sounds
 
@@ -23,14 +24,21 @@ Text for the app's credits screen. Each third-party model folder has a README.md
 ## Video
 
 - "Vanlife reis Balkan en Europa, Sarajevo to Mostar" (https://www.youtube.com/watch?v=VRTlhgQBZsY) by 4 MAN on the road, Creative Commons Attribution. Modified: shortened and joined with another clip.
+- Jump from Stari most (https://www.pexels.com/video/iconic-bridge-dive-stari-most-in-mostar-37818904/) by Sandin Redzo, Pexels License. Modified: shortened, joined with the road clip, sound added.
 
 ## Map data (reljef)
 
 - Sentinel-2 cloudless – https://s2maps.eu by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2020), CC BY-NC-SA 4.0.
 - Elevation: Terrain Tiles on AWS (Mapzen), based on SRTM.
 - Rivers and railway: © OpenStreetMap contributors (ODbL).
+- Talgo route map: © OpenStreetMap contributors (ODbL), via Overture Maps.
+
+## Fonts
+
+- Alegreya, Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya), SIL Open Font License 1.1.
+- Almendra, Copyright (c) 2011-2012 Ana Sanfelippo, SIL Open Font License 1.1. Modified and renamed to "NizNeretvuNaslov".
 
 ## Own work
 
-- Herzegovinian bellflower (zvončić), relief model and the ŽFBiH Talgo train: made by the author of the project.
+- Herzegovinian bellflower (zvončić) and relief model: made by the author of the project.
 - Sound of the Buna at the Blagaj Tekija: recorded by the author of the project.
