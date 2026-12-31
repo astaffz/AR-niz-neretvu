@@ -344,8 +344,8 @@ MonoBehaviour:
   showSeasons: 0
   song: {fileID: 0}
   opensFishingGame: 0
-  scrollWidth: 924
-  scrollHeight: 904
+  scrollWidth: 944
+  scrollHeight: 870
 --- !u!1 &1320368681075071193
 GameObject:
   m_ObjectHideFlags: 0
@@ -740,8 +740,8 @@ MonoBehaviour:
   showSeasons: 0
   song: {fileID: 0}
   opensFishingGame: 0
-  scrollWidth: 924
-  scrollHeight: 904
+  scrollWidth: 944
+  scrollHeight: 848
 --- !u!1 &1810907931018324925
 GameObject:
   m_ObjectHideFlags: 0
@@ -787,15 +787,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIInfo
   title: Aidov babo
-  text: "Aidov babo nije \u0107evape okreno"
+  text: "<align=center>Aidov babo nije \u0107evape okreno"
   picture: {fileID: 0}
   sounds: []
   video: {fileID: 0}
   showSeasons: 0
   song: {fileID: 0}
   opensFishingGame: 0
-  scrollWidth: 668
-  scrollHeight: 460
+  scrollWidth: 740
+  scrollHeight: 420
 --- !u!1 &2014156622076304428
 GameObject:
   m_ObjectHideFlags: 0
@@ -2131,16 +2131,16 @@ ParticleSystem:
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
         ctime0: 0
-        ctime1: 1092
-        ctime2: 2185
+        ctime1: 273
+        ctime2: 546
         ctime3: 65535
         ctime4: 0
         ctime5: 0
         ctime6: 0
         ctime7: 0
         atime0: 0
-        atime1: 1092
-        atime2: 2185
+        atime1: 273
+        atime2: 546
         atime3: 65535
         atime4: 0
         atime5: 0
@@ -2198,7 +2198,7 @@ ParticleSystem:
           inWeight: 0
           outWeight: 0
         - serializedVersion: 3
-          time: 0.033333335
+          time: 0.008333334
           value: 1
           inSlope: 0
           outSlope: 0
@@ -2448,7 +2448,7 @@ ParticleSystem:
           inWeight: 0
           outWeight: 0
         - serializedVersion: 3
-          time: 0.033333335
+          time: 0.008333334
           value: 1
           inSlope: 0
           outSlope: 0
@@ -4765,15 +4765,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIInfo
   title: "Hercegova\u010Dki zvon\u010Di\u0107"
-  text: "<i>Campanula hercegovina</i>\nEndem Dinarida koji raste u pukotinama kre\u010Dnja\u010Dkih stijena. Cvjeta <b>od juna do augusta</b> svijetloplavim zvonastim cvjetovima s pet re\u017Enjeva. Otkrio ga je Arpad von Degen, 20. jula 1886. na Tisovici na Prenju."
+  text: "<align=center><i>Campanula hercegovina</i>\n</align>Endem Dina\xADrida koji raste u puko\xADti\xADnama kre\u010D\xADnja\u010Dkih sti\xADjena. Cvjeta <b>od juna do augusta</b> svijetlo\xADplavim zvona\xADstim cvjeto\xADvima s pet re\u017E\xADnjeva. Otkrio ga je Arpad von Degen, 20. jula 1886. na Tiso\xADvici na Pre\xADnju."
   picture: {fileID: 0}
   sounds: []
   video: {fileID: 0}
   showSeasons: 1
   song: {fileID: 3840247959887165339}
   opensFishingGame: 0
-  scrollWidth: 668
-  scrollHeight: 904
+  scrollWidth: 740
+  scrollHeight: 822
 --- !u!114 &3840247959887165339
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5214,7 +5214,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::POIInfo
   title: Tekija na Buni
-  text: "Prepoznatljiva dervi\u0161ka tekija izgra\u0111ena oko 1520. godine u Blagaju. Pored Tekije, iz pe\u0107ine izvire rijeka Buna, jedno od najve\u0107ih kr\u0161kih izvori\u0161ta na svijetu. "
+  text: "Prepo\xADznat\xADljiva der\xADvi\u0161ka tekija izgra\xAD\u0111ena oko 1520. godine u Bla\xADgaju. Pored Tekije, iz pe\xAD\u0107ine izvire rijeka Buna, jedno od naj\xADve\u0107ih kr\u0161kih izvo\xADri\u0161ta na svijetu. "
   picture: {fileID: 0}
   sounds:
   - {fileID: 1623394901833315465}
@@ -5223,7 +5223,7 @@ MonoBehaviour:
   showSeasons: 0
   song: {fileID: 0}
   opensFishingGame: 0
-  scrollWidth: 668
+  scrollWidth: 684
   scrollHeight: 844
 --- !u!1 &8937088266797728741
 GameObject:
